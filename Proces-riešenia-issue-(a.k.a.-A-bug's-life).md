@@ -34,13 +34,13 @@
   > Ak je počet _párikov_ práve čakajúcich na rande vyšší než je počet voľných **testovacích serverov** odporúča sa konflikt vyriešiť turnajom _kameň-papier-nožnice cez telefón_, a určiť si tak poradie.
 
 3. **Tester** riešenie otestuje, pričom sa zameriava na issue, ktoré aktuálne riešenie malo riešiť. Následne skontroluje stabilitu zvyšku systému (proste, či sa omylom niečo iné nedobabralo popri riešení).
-4. Ak je rande úspešné **tester** sa podpíše pod issue v **github projekte** tým, že sa assignne na príslušný issue.
-5. Ak sa nájde chyba **developer**:
+4. Ak sa nájde chyba **developer**:
   1. napíšu o tom v slack kanáli **dev-notify**
   2. odstránia všetkých assignnutých testerov z príslušného issue v **github projekte**
   3. kartiču v **github projekte** presunú do stĺpca _In Progress_
   4. proces sa vracia do 3. kroku 3. fázy.
-6. Ak má issue vplyv na UX, preferuje sa aby si developer túto fázu zopakoval s niekoľkými **testermi**, čo majú po ruke rôzne zariadenia a platformy. Čím viac testeris tym viac kvalitas.
+5. **Tester** sa podpíše pod issue v **github projekte** tým, že sa assignne na príslušný issue.
+  > Ak má issue vplyv na UX, preferuje sa aby si developer túto fázu zopakoval s niekoľkými **testermi**, čo majú po ruke rôzne zariadenia a platformy. Čím viac testeris tym viac kvalitas.
 7. **Developer** príslušnú issue presunie do stĺpca _Code review_ v **github projekte**.
 8. **Developer** naznačí **koordinátorom**, že task dokončil **dev-notify**.
 9. **Developer** vytvorí v githube **pull-request** zo svojej branch do **master** branch.
