@@ -4,11 +4,12 @@
 2. **Tester** môže k čerstvo vytvorenému issue priradiť jednu alebo viac **labels**, ktoré bližšie popisujú dôležitosť a vlastnosti issue a pridá nejaký popis ak je treba.
 3. Ak je issue extra súrny, **tester** oznámi túto skutočnosť v slack kanáli **test-critical** na, to aby o tom informoval **koordinátorov** a **developerov**. Ak live servre horia, nevahajte kludne aj volať ľubovolnému **koordinátorovi** prípadne **developerovi**.
 
-# Fáza 2: Voľba riešiteľa
+# Fáza 2: Priradenie riešiteľa
 
 1. **Koordinátor** si zvolí **issue** a **developera**, ktorý ho má riešiť a túto voľbu potvrdí tým, že daného **developera** assignne do **issue** a presunie do stĺpca _TODO_ v **github projekte**.
 Tento krok môže vykonať aj iniciatívny **developer**, pričom priradí **issue** sebe. Preferuje sa, aby developer vyberal issues s _vysokou prioritou_.
 2. **Koordinátor** túto skutočnosť oznámi na slack kanáli **dev-notify**.
+3. Ak má **developer** výhrady voči danej volbe (napr. že nestíha v najbližšiu dobu sa tomu venovať), napíše o tom **koordinátorovi**, ktorý mu danú issue pridelil.
 
 # Fáza 3: Implementácia riešenia
 
