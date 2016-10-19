@@ -20,7 +20,10 @@
 2. **Developer** vytvorí vo svojom git repozitári novú **feature branch**, do ktorej sa checkoutne.
 3. **Developer** si vyvíja riešenie, zbiehava si vlastné automatizované a manuálne testy, commituje si, kým nie je so svojim dielom spokojný.
 4. **Developer** pushne svoju **feature branch** do remote repozitára.
-5. Keď budú automatizované testy, **developer** si nájde čas kedy bude **testovací server** volný. Následne nasadí svoju branch na tento server a spustí spomínané testy naň (prípadne skúsi sám nejaké manuálne). Ak sú úspešné pokračuje do ďalšej fázi, inak sa proces vracia do 3. kroku 3. fázy.
+5. Keď budú automatizované testy, **developer** si nájde čas kedy bude **testovací server** volný a:
+  1. nasadí svoju branch na tento server
+  2. spustí spomínané testy naň (prípadne skúsi sám nejaké manuálne)
+  2. ak testy zlyhajú, proces sa vracia do 3. kroku 3. fázy.
 6. **Developer** príslušnú issue presunie do stĺpca _Testing_ v **github projekte**.
 
 # Fáza 4: Testovanie riešenia
