@@ -27,7 +27,11 @@ Tento krok môže vykonať aj iniciatívny **developer**, pričom priradí **iss
 2. V čase rande **developer** nasadí svoju **branch** do nejakej inštancie **testovacieho servera** (zatial jedna, možno ich bude viac). Ak je počet _párikov_ práve čakajúcich na rande vyšší než je počet voľných **testovacích serverov** odporúčame konflikt vyriešiť turnajom "kameň-papier-nožnice cez telefón", a určiť si tak poradie.
 3. **Tester** riešenie otestuje, pričom sa zameriava na issue, ktoré aktuálne riešenie malo riešiť. Následne skontroluje stabilitu zvyšku systému (proste, či sa omylom niečo iné nedobabralo popri riešení).
 4. Ak je rande úspešné **tester** sa podpíše pod issue v **github projekte** tým, že sa assignne na príslušný issue.
-5. Ak sa nájde chyba **developer** odstráni všetkých assignnutých testerov z príslušného issue a proces sa vracia do 3. kroku 3. fázy.
+5. Ak sa nájde chyba **developer**:
+  1. napíšu o tom v slack kanáli **dev-notify**
+  2. odstránia všetkých assignnutých testerov z príslušného issue v **github projekte**
+  3. kartiču v **github projekte** presunú do stĺpca _In Progress_
+  4. proces sa vracia do 3. kroku 3. fázy.
 6. Ak má issue vplyv na UX, preferuje sa aby si developer túto fázu zopakoval s niekoľkými **testermi**, čo majú po ruke rôzne zariadenia a platformy. Čím viac testeris tym viac kvalitas.
 7. **Developer** príslušnú issue presunie do stĺpca _Code review_ v **github projekte**.
 8. **Developer** naznačí **koordinátorom**, že task dokončil **dev-notify**.
@@ -42,7 +46,9 @@ Tento krok môže vykonať aj iniciatívny **developer**, pričom priradí **iss
   2. odstránia všetkých assignnutých testerov z príslušného issue v **github projekte**
   3. kartiču v **github projekte** presunú do stĺpca _In Progress_
   4. proces sa vracia do 3. kroku 3. fázy.
-4. V opačnom prípade sa **pull-request** akceptuje, a ak **kontrolor** túto skutočnosť oznámi do slack kanálu **dev-notify**.
+4. V opačnom prípade sa **pull-request** akceptuje, čím sa mergne do **master** branach-e.
+5. **Kontrolor** túto skutočnosť oznámi do slack kanálu **dev-notify**.
+6. **Kontrolor** príslušnú issue presunie do stĺpca _Done_ v **github projekte**.
 
 # Fáza 6: Nasadenie riešenia
 
