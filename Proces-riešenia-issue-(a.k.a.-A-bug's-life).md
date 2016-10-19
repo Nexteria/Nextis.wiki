@@ -40,7 +40,9 @@
   3. kartiču v **github projekte** presunú do stĺpca _In Progress_
   4. proces sa vracia do 3. kroku 3. fázy.
 5. **Tester** sa podpíše pod issue v **github projekte** tým, že sa assignne na príslušný issue.
+
   > Ak má issue vplyv na UX, preferuje sa aby si developer túto fázu zopakoval s niekoľkými **testermi**, čo majú po ruke rôzne zariadenia a platformy. Čím viac testeris tym viac kvalitas.
+
 7. **Developer** príslušnú issue presunie do stĺpca _Code review_ v **github projekte**.
 8. **Developer** naznačí **koordinátorom**, že task dokončil **dev-notify**.
 9. **Developer** vytvorí v githube **pull-request** zo svojej branch do **master** branch.
