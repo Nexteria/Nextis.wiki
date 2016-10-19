@@ -44,7 +44,7 @@
   > Ak má issue vplyv na UX, preferuje sa aby si developer túto fázu zopakoval s niekoľkými **testermi**, čo majú po ruke rôzne zariadenia a platformy. Čím viac testeris tym viac kvalitas.
 
 7. **Developer** príslušnú issue presunie do stĺpca _Code review_ v **github projekte**.
-8. **Developer** naznačí **koordinátorom**, že task dokončil **dev-notify**.
+8. **Developer** naznačí **koordinátorom**, že task dokončil správou v slack kanálu **dev-notify**.
 9. **Developer** vytvorí v githube **pull-request** zo svojej branch do **master** branch.
 
 # Fáza 5: Code review riešenia
