@@ -6,8 +6,9 @@
 
 # Fáza 2: Voľba riešiteľa
 
-**Koordinátor** si zvolí **issue** a **developera**, ktorý ho má riešiť a túto voľbu potvrdí tým, že daného **developera** assignne do **issue** a presunie do stĺpca _TODO_ v **github projekte**.
+1. **Koordinátor** si zvolí **issue** a **developera**, ktorý ho má riešiť a túto voľbu potvrdí tým, že daného **developera** assignne do **issue** a presunie do stĺpca _TODO_ v **github projekte**.
 Tento krok môže vykonať aj iniciatívny **developer**, pričom priradí **issue** sebe. Preferuje sa, aby developer vyberal issues s _vysokou prioritou_.
+2. **Koordinátor** túto skutočnosť oznámi na slack kanáli **dev-notify**.
 
 # Fáza 3: Implementácia riešenia
 
