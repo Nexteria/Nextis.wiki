@@ -2,7 +2,7 @@
 
 1. **Tester** objaví chybu alebo požiadavku a vytvorí pre ňu **issue** s výstižným názvom v githube.
 2. **Tester** môže k čerstvo vytvorenému issue priradiť jednu alebo viac **labels**, ktoré bližšie popisujú dôležitosť a vlastnosti issue a pridá nejaký popis ak je treba.
-3. Ak je issue extra súrny, **tester-ovi** slúži slackový kanál **tes-critical** na, to aby o tom informoval **koordinátorov** a **developerov**. Ak live servre horia, nevahajte kludne aj volať ľubovolnému **koordinátorovi** prípadne **developerovi**.
+3. Ak je issue extra súrny, **tester** oznámi túto skutočnosť v slack kanáli **test-critical** na, to aby o tom informoval **koordinátorov** a **developerov**. Ak live servre horia, nevahajte kludne aj volať ľubovolnému **koordinátorovi** prípadne **developerovi**.
 
 # Fáza 2: Voľba riešiteľa
 
