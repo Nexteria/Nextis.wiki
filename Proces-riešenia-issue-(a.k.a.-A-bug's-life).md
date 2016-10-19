@@ -17,9 +17,9 @@
 
 1. **Developer** naznačí **koordinátorom**, že na tasku začal pracovať tým, že napíše do kanála **dev-notify**.
 2. **Developer** príslušnú issue presunie do stĺpca _In Progress_ v **github projekte**.
-2. **Developer** vytvorí vo svojom git repozitári novú **branch**, do ktorej sa checkoutne.
+2. **Developer** vytvorí vo svojom git repozitári novú **feature branch**, do ktorej sa checkoutne.
 3. **Developer** si vyvíja riešenie, zbiehava si vlastné automatizované a manuálne testy, commituje si, kým nie je so svojim dielom spokojný.
-4. **Developer** pushne svoju **branch** do remote repozitára.
+4. **Developer** pushne svoju **feature branch** do remote repozitára.
 5. Keď budú automatizované testy, **developer** si nájde čas kedy bude **testovací server** volný. Následne nasadí svoju branch na tento server nasadí a spustí spomínané testy naň (prípadne skúsi sám nejaké manuálne). Ak sú úspešné pokračuje do ďalšej fázi, inak sa proces vracia do 3. kroku 3. fázy.
 6. **Developer** príslušnú issue presunie do stĺpca _Testing_ v **github projekte**.
 
