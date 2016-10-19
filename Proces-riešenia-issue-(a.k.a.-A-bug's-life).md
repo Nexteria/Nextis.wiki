@@ -7,7 +7,9 @@
 # Fáza 2: Priradenie riešiteľa
 
 1. **Koordinátor** si zvolí **issue** a **developera**, ktorý ho má riešiť a túto voľbu potvrdí tým, že daného **developera** assignne do **issue** a presunie do stĺpca _TODO_ v **github projekte**.
+
 > Tento krok môže vykonať aj iniciatívny **developer**, pričom priradí **issue** sebe. Preferuje sa, aby developer vyberal issues s _vysokou prioritou_.
+
 2. **Koordinátor** túto skutočnosť oznámi na slack kanáli **dev-notify**.
 3. Ak má **developer** výhrady voči danej volbe (napr. že nestíha v najbližšiu dobu sa tomu venovať), napíše o tom **koordinátorovi**, ktorý mu danú issue pridelil.
 
