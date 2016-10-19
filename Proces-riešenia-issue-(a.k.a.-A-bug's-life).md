@@ -49,7 +49,10 @@
 
 # Fáza 5: Code review riešenia
 
-1. **Koordinátor** buď osobne skontroluje daný **pull-request** alebo na to určí **developera**, pre účely tejto fáze sa takto tento člen tímu (či už **koordinátor** alebo **developer**) stáva **kontrolorom**. **Kontrolor** vždy musí byť iný člen tím, než je pôvodný **developer** riešenia.
+1. **Koordinátor** buď osobne skontroluje daný **pull-request** alebo na to určí **developera**.
+  
+  > Pre účely tejto fáze sa takto tento člen tímu (či už **koordinátor** alebo **developer**) stáva **kontrolorom**. **Kontrolor** vždy musí byť iný člen tím, než je pôvodný **developer** riešenia.
+
 2. Ak **kontrolor** nie je spokojný s riešením, svoje výhrady si vyrieši s pôvodným **developerom** osobne (napr. cez private chat v slacku).
 3. Ak sa **kontrolor** a **developer** zhodnú na potrebných zmenách:
   1. napíšu o tom v slack kanáli **dev-notify**
