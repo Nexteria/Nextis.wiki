@@ -1,6 +1,6 @@
 # Testeri
 
-Oči a uši nášho tímu, ktorí zbierajú požiadavky od našich **klientov**. Keď **developeri** dokončia svoju prácu na issue je ich úlohou ustrážiť živú verziu stránky pred možnými chybami a zaisťovať tak kvalitu výsledného riešenia.
+Oči a uši nášho tímu, ktorí zbierajú požiadavky od našich **klientov**, čím sú vlastne z časti aj _bizni analytici_. Keď **developeri** dokončia svoju prácu na issue je ich úlohou ustrážiť živú verziu stránky pred možnými chybami a zaisťovať tak kvalitu výsledného riešenia.
 
 * Lukáš Sabo
 * Matúš Furek
@@ -23,10 +23,20 @@ Zoznam:
 
 Zbierajú požiadavky od **testerov** a priradzujú úlohy **developerom**. Taktiež dbajú na to, aby každý člen tímu (vrátane nich) mal čo robiť. Tým, že sú zároveň _architekti_ systému, poskytujú support pre **developerov**, keď sú nejaké nejasnosti v implementácii. Vo všeobecnosti je možné sa na nich obracať v prípade akéhokoľvek problému v projekte.
 
-Zoznam:
-* Dušan Plavák (hlavne podpora developerov)
-* Osama Hassanein (podpora hocikoho)
-* Nina Suchánková (hlavne podpora testerov)
+Zoznam (ku každému koordinátorovi sú pridelení členovia tímu o ktorých sa primárne starajú):
+* Dušan Plavák
+  hlavne podpora developerov:
+  * Martin Bokša
+  * Martin Filek
+* Osama Hassanein
+  hlavne podpora developerov ale aj hocikoho iného:
+  * Dominik Petrovič
+  * Matej Králik
+  * Timco Vančo
+* Nina Suchánková
+  hlavne podpora testerov:
+  * Lukáš Sabo
+  * Matúš Furek
 
 # Klienti
 
