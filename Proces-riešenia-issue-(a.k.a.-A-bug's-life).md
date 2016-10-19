@@ -15,7 +15,7 @@
 
 # Fáza 3: Implementácia riešenia
 
-1. **Developer** naznačí **koordinátorom**, že na tasku začal pracovať tým, že napríše do kanála **dev-notify**.
+1. **Developer** naznačí **koordinátorom**, že na tasku začal pracovať tým, že napíše do kanála **dev-notify**.
 2. **Developer** príslušnú issue presunie do stĺpca _In Progress_ v **github projekte**.
 2. **Developer** vytvorí vo svojom git repozitári novú **branch**, do ktorej sa checkoutne.
 3. **Developer** si vyvíja riešenie, zbiehava si vlastné automatizované a manuálne testy, commituje si, kým nie je so svojim dielom spokojný.
