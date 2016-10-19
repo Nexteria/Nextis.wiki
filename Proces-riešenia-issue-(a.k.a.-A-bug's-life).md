@@ -29,7 +29,10 @@
 # Fáza 4: Testovanie riešenia
 
 1. **Developer**, ktorý riešenie vytvoril si dohodne rande s ľubovolným **testerom**, čo je poruke.
-2. V čase rande **developer** nasadí svoju **branch** do nejakej inštancie **testovacieho servera** (zatial jedna, možno ich bude viac). Ak je počet _párikov_ práve čakajúcich na rande vyšší než je počet voľných **testovacích serverov** odporúčame konflikt vyriešiť turnajom "kameň-papier-nožnice cez telefón", a určiť si tak poradie.
+2. V čase rande **developer** nasadí svoju **branch** do nejakej inštancie **testovacieho servera** (zatial jedna, možno ich bude viac).
+
+> Ak je počet _párikov_ práve čakajúcich na rande vyšší než je počet voľných **testovacích serverov** odporúčame konflikt vyriešiť turnajom "kameň-papier-nožnice cez telefón", a určiť si tak poradie.
+
 3. **Tester** riešenie otestuje, pričom sa zameriava na issue, ktoré aktuálne riešenie malo riešiť. Následne skontroluje stabilitu zvyšku systému (proste, či sa omylom niečo iné nedobabralo popri riešení).
 4. Ak je rande úspešné **tester** sa podpíše pod issue v **github projekte** tým, že sa assignne na príslušný issue.
 5. Ak sa nájde chyba **developer**:
