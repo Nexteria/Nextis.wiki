@@ -12,11 +12,9 @@ Pešiaci nášho projektu, ktorí na bojovom poli potia slzy a krv nad klávesni
 
 Zoznam:
 * Dominik Petrovič
-* Dušan Plavák
 * Martin Bokša
 * Martin Filek
 * Matej Králik
-* Osama Hassanein
 * Timco Vančo
 
 # Koordinátori
